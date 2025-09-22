@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+venv*/
+venv_expoosaka/
+
+# Build / Dist
+build/
+dist/
+
+# Local OS / IDE
+.DS_Store
+Thumbs.db
+*.log
+
+# Large assets not for repo
+RelaxationVR/
+Screenshots/
+qr_codes/
+
+# PyInstaller specs
+*.spec
+
+# Env files
+config.txt
+
+# Unused/optional scripts (excluded for repo cleanliness)
+gui_experimental.py
+qr_generator.py
+qr_viewer.py
+RelaxationTriggerSimulator.py
+hook-*.py
+
